@@ -1,10 +1,10 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-:root{
+:root {
     --brand-color-light: #60A5FA;
     --brand-color-dark: #1D4ED8;
     
@@ -24,21 +24,48 @@
 
 }
 
-body{
+body {
     font: var(--text);
     color: var(--text-color-primary);
     background-color: var(--bg-color);
 }
 
-a{
+a {
     text-decoration: none;
     color: inherit;
 }
 
-a:hover{
+a:hover {
     color: var(--brand-color-light);
 }
 
-h1, h2, h3{
+h1, h2, h3 {
     font: inherit;
+}
+
+.container {
+    max-width: 1280px;
+    padding-inline: 32px;
+    margin-inline: auto;
+}
+
+div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ultility-first */
+.grid {
+    display: grid;
+}
+
+.grid-flow-col {
+    grid-auto-flow: column;
+}
+
+#secondary {
+    padding-block: 14px;
+    border: solid 1px var(--stroke-color);
+    border-inline: none;
 }
